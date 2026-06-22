@@ -1,25 +1,25 @@
 # Hello World Lab
 
-一个面向编程初学者的开源练习仓库，用简单、可运行、可测试的示例帮助新手理解 Python 项目的基本结构。
+A beginner-friendly open source lab for learning how a small Python project is organized, tested, documented, and maintained.
 
-This repository is a beginner-friendly open source lab for learning how a small Python project is organized, tested, documented, and maintained.
+This repository started as a simple hello world project and is being upgraded into a practical learning resource for new programmers.
 
-## 项目目标
+## Goals
 
-- 用最小示例讲清楚 Python 函数、命令行程序和自动化测试。
-- 给初学者一个可以 fork、修改、提交 PR 的练习项目。
-- 持续补充中文说明、入门任务和简单测试案例。
-- 作为学习 AI 辅助编程、代码审查和文档维护的公开样例。
+- Explain Python functions, command line tools, and automated tests with small examples.
+- Give beginners a safe repository to fork, modify, and use for pull request practice.
+- Keep improving documentation, examples, tests, and contributor workflows.
+- Serve as a public example of learning AI-assisted coding and open source maintenance.
 
-## 功能
+## Features
 
-- `hello_world.greet()`：生成问候语。
-- `hello-world` 命令行工具：在终端输出问候语。
-- `pytest` 测试：验证基础行为。
-- GitHub Actions：每次 push 或 PR 自动运行测试。
-- Issue / PR 模板：方便后续维护和协作。
+- `hello_world.greet()` generates a friendly greeting.
+- `hello-world` command line tool prints a greeting in the terminal.
+- `pytest` tests verify the core behavior.
+- GitHub Actions runs tests on pushes and pull requests.
+- Issue and pull request templates make collaboration easier.
 
-## 快速开始
+## Quick Start
 
 ```powershell
 git clone https://github.com/lee0933788654-bit/hello-world.git
@@ -30,19 +30,19 @@ python -m pip install -U pip
 python -m pip install -e ".[dev]"
 ```
 
-运行命令行示例：
+Run the command line example:
 
 ```powershell
 hello-world Codex
 ```
 
-运行测试：
+Run tests:
 
 ```powershell
 pytest
 ```
 
-## 示例
+## Example
 
 ```python
 from hello_world import greet
@@ -50,33 +50,33 @@ from hello_world import greet
 print(greet("Open Source"))
 ```
 
-输出：
+Output:
 
 ```text
 Hello, Open Source!
 ```
 
-## 适合贡献的任务
+## Good First Contributions
 
-- 增加更多入门示例，例如变量、循环、条件判断和文件读写。
-- 改进中文 README 和英文 README 内容。
-- 添加更多测试用例。
-- 增加 beginner-friendly issue。
-- 整理学习路线和常见问题。
+- Add more beginner examples, such as variables, loops, conditionals, and file I/O.
+- Improve documentation.
+- Add more tests.
+- Create beginner-friendly issues.
+- Organize a learning roadmap and FAQ.
 
-## 项目路线图
+## Roadmap
 
-- [x] 建立基础 Python 包结构。
-- [x] 增加命令行入口和单元测试。
-- [x] 增加贡献指南、行为准则和 GitHub 模板。
-- [ ] 增加更多 beginner-friendly 示例。
-- [ ] 增加中英文教程页面。
-- [ ] 增加自动发布流程。
+- [x] Create a basic Python package structure.
+- [x] Add a command line entry point and unit tests.
+- [x] Add contribution guidelines, a code of conduct, and GitHub templates.
+- [ ] Add more beginner-friendly examples.
+- [ ] Add tutorial pages.
+- [ ] Add an automated release workflow.
 
-## 贡献
+## Contributing
 
-欢迎提交 Issue 或 Pull Request。开始前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before getting started.
 
-## 许可证
+## License
 
-本项目使用 MIT License，详见 [LICENSE](LICENSE)。
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
